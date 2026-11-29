@@ -186,7 +186,7 @@ Where:
 - $RE$ = Right-side distance error
 - $W_{front}$ = Weight assigned to front obstacle avoidance
 - $W_{right}$ = Weight assigned to right-side distance control
-- 
+  
 Here, the weights are derived from the front and right proximity membership values.
 
 The same weighted combination is applied to both speed and direction, producing the final control output for the robot.
