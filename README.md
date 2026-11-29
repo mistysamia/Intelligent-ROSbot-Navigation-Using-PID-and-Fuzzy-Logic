@@ -92,11 +92,19 @@ The controller calculates the error between the desired distance from the right 
 - **Integral (I):** Accumulates error over time to account for persistent deviation.
 - **Derivative (D):** Responds to changes in error to help adjust the controller's response.
 
-The controller combines these components using the PID gains:
+The PID controller calculates the steering correction using the following equation:
 
-\[
-PID = K_p e + K_i \sum e + K_d(e-e_{previous})
-\]
+$$
+PID = K_p e + K_i \sum e + K_d (e - e_{\text{previous}})
+$$
+
+Where:
+- $K_p$ = Proportional gain
+- $K_i$ = Integral gain
+- $K_d$ = Derivative gain
+- $e$ = Current error (difference between desired and actual distance)
+- $e_{\text{previous}}$ = Previous error
+- $\sum e$ = Accumulated error over time
 
 The controller output is used to adjust the robot's movement to follow the right edge.
 
