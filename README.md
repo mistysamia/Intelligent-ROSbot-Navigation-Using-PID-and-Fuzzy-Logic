@@ -173,12 +173,20 @@ Special conditions are applied to handle cases where both membership values are 
 
 The final speed and direction are calculated using a weighted-average defuzzification approach:
 
-\[
+The final steering output is calculated using a weighted average of the obstacle avoidance (OA) and right-side error (RE) signals:
+
+$$
 Output =
 \frac{OA \cdot W_{front} + RE \cdot W_{right}}
 {W_{front}+W_{right}}
-\]
+$$
 
+Where:
+- $OA$ = Obstacle avoidance signal
+- $RE$ = Right-side distance error
+- $W_{front}$ = Weight assigned to front obstacle avoidance
+- $W_{right}$ = Weight assigned to right-side distance control
+- 
 Here, the weights are derived from the front and right proximity membership values.
 
 The same weighted combination is applied to both speed and direction, producing the final control output for the robot.
