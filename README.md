@@ -30,7 +30,7 @@ This demonstrates the PID controller's ability to correct its trajectory over ti
 
 #### Obstacle Avoidance and Right-Edge Following
 
-![Fuzzy navigation arena illustration](images/fuzzy-obstacle-avoidance-arena.png)
+<img width="1226" height="1283" alt="ROSbot_Maze_Navigation_Guide_reversed_fixed (1)" src="https://github.com/user-attachments/assets/f22ce073-70c1-455a-8d41-de3bb0e58347" />
 
 To evaluate the stability and effectiveness of the integrated fuzzy logic controller, I placed as many obstacles as practical throughout the arena to create a challenging navigation environment.
 
